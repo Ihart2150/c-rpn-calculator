@@ -1,1 +1,0 @@
-# c-rpn-calculator
